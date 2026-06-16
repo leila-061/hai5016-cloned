@@ -1,3 +1,4 @@
+# Re-trigger GitHub workflow indexing
 name: Daily menu scrape
 
 on:
